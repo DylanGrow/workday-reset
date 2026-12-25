@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#17233c">
+    <meta name="description" content="A private, quick reset for focus, calm, music, and trivia.">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'none'; font-src 'self'; media-src 'self'; worker-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'">
+    <link rel="manifest" href="./manifest.webmanifest">
+    <link rel="icon" href="./icon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="./styles.css">
+    <title>Workday Reset</title>
+  </head>
+  <body>
+    <main class="shell">
+      <header class="topbar">
+        <div>
+          <p class="eyebrow">Workday Reset</p>
+          <h1>Reset &amp; refocus</h1>
+        </div>
+        <button id="theme-button" class="icon-button" type="button" aria-label="Switch to calm theme">Aa</button>
+      </header>
+
+      <section class="focus-card" aria-labelledby="verse-heading">
+        <p id="verse-heading" class="card-label">Motivation</p>
+        <blockquote id="verse-text"></blockquote>
+        <p id="verse-reference" class="reference"></p>
+      </section>
+
+      <section class="grid">
+        <article class="card">
+          <div class="card-header">
+            <h2>Quick quiz</h2>
+            <span id="quiz-count" class="pill">1 / 3</span>
+          </div>
+          <p id="quiz-question" class="question" aria-live="polite"></p>
+          <div id="quiz-options" class="options"></div>
+          <p id="quiz-feedback" class="feedback" role="status"></p>
+        </article>
+
+        <article class="card">
+          <div class="card-header">
+            <h2>Reset timer</h2>
+            <span class="pill">60 sec</span>
+          </div>
+          <div class="timer-wrap">
+            <p id="timer" class="timer" aria-live="polite">01:00</p>
+            <button id="timer-button" class="primary" type="button">Start breath</button>
+          </div>
+        </article>
+
+        <article class="card music-card">
+          <div>
+            <p class="card-label">Music cue</p>
+            <h2 id="music-title"></h2>
+            <p id="music-detail" class="muted"></p>
+          </div>
+          <button id="tone-button" class="round-button" type="button" aria-label="Play a short uplifting tone">Play</button>
+        </article>
+      </section>
+
+      <button id="new-reset" class="reset-button" type="button">New reset</button>
+      <p id="next-step" class="next-step" aria-live="polite"></p>
+    </main>
+    <script src="./app.js" defer></script>
+  </body>
+</html>
